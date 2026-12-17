@@ -8,3 +8,7 @@ Yalnız bir proje için: `<proje>/.claude/skills/ameliyat-raporu/` altına çık
 
 Claude Code'u yeniden başlat; `/ameliyat-raporu` yaz ya da doğrudan dikteyi ver, skill otomatik devreye girer.
 claude.ai / Desktop için: Ayarlar > Capabilities > Skills > Upload ile aynı zip yüklenebilir.
+
+Gereksinimler (17.12.2026):
+- Python 3. Hesaplamalar `scripts/hesap.py` ile yapılır. Öz-test: `python scripts/hesap.py --test`
+- Word çıktısı için `pip install python-docx` gerekir (`scripts/word.py`).

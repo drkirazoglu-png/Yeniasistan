@@ -13,3 +13,5 @@ Bu depoda hasta verisi yoktur ve olmamalıdır.
 
 ## Kurulum
 `ameliyat-raporu/` klasörünü `~/.claude/skills/` (Windows: `%USERPROFILE%\.claude\skills\`) altına kopyala, Claude Code'u yeniden başlat.
+
+`<RAPOR_KLASORU>` ve `<ANTET_SABLONU.docx>` yer tutucularını kendi klasör ve antet yolunla değiştir (`SKILL.md`, `references/cerrah_tercihleri.md` bölüm 13). Hesaplama: `python ameliyat-raporu/scripts/hesap.py vaka.json`; Word çıktısı için `pip install python-docx`.

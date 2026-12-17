@@ -30,76 +30,11 @@ Hasta bazında değişen tüm alanlar "……" olarak, seçenekler ise [A / B / 
 
 ## Ortak başlık ve kapanış: her raporun iskeleti
 
-Aşağıdaki iki blok bütün işlemlerde kullanılır. İşleme özel şablon bu ikisinin arasına yerleştirilir. Tekrar eden üç veri bloğu (İmplant, Liposuction, Yağ grefti) bir kez tanımlanmıştır ve işlem şablonlarında adlarıyla anılır.
+İskelet bütün işlemlerde kullanılır. İşleme özel şablon iskeletteki işaretli satırın yerine yerleştirilir. Tekrar eden üç veri bloğu (İmplant, Liposuction, Yağ grefti) bir kez tanımlanmıştır ve işlem şablonlarında adlarıyla anılır.
 
-### RAPOR İSKELETİ (ORTAK BAŞLIK + ORTAK KAPANIŞ, cerrahın onayladığı son hali – 28.10.2026)
+### RAPOR İSKELETİ
 
-```text
-AMELİYAT RAPORU (AMELİYAT NOTU)
-Hasta adı soyadı: ……            T.C. Kimlik / Pasaport No: ……        Doğum tarihi: ……
-Protokol / Dosya No: ……                           Ameliyat tarihi: ……
-Ameliyat türü: Elektif
-
-1. HİKAYE VE ENDİKASYON
-Başvuru şikayeti / talebi ve öykü: ……
-İşlemle ilişkili özgeçmiş (ek hastalık, ilaç, alerji): ……
-Antikoagülan / antiagregan: [kullanmıyor / …… ; kesilme tarihi ……]
-Sigara: [yok / var – bırakma süresi ……]
-Caprini skoru: ……
-
-2. FİZİK MUAYENE
-Ağırlık: …… kg   Boy: …… cm   VKİ: ……
-İşlem bölgesi bulguları ve preop asimetri: ……  (hastaya gösterildi, bilgilendirildi)
-Ön tanı (ICD-10): ……
-Planlanan işlem(ler): ……
-
-3. OPERASYON NOTU
-İnsizyon saati: ……   Son sütür saati: ……   Time-out saati: ……
-Sorumlu cerrah: ……   Anestezi uzmanı: ……
-Yapılan işlem(ler): ……
-Son tanı (postop): ……
-Anestezi tipi: Genel (ETT)
-Onam: İşleme özel bilgilendirilmiş onam alındı (tarih: ……). Fotoğraf onamı: var.
-Preop işaretleme: Cerrah tarafından, ayakta pozisyonda; taraf işareti yapıldı.
-Preop fotoğraflar kurumsal arşive kaydedildi.
-Pozisyon: [Supin / Prone / Jackknife / Litotomi]
-Bası noktaları pozisyona uygun pedlendi. Gözlere pomad uygulandı, kapaklar koruyucu ile kapatıldı.
-Cilt hazırlığı: Povidon iyot, polihexanid solüsyon
-Antibiyotik profilaksisi: …… (ilaç) …… mg IV, insizyondan …… dk önce. Ek doz: [yok / …… mg, saat ……]
-VTE profilaksisi: Mekanik: antiembolik çorap ; Farmakolojik: [DMAH …… , ilk doz …… / planlanmadı – gerekçe …… / hasta reddetti]
-Lokal anestezik / tümesan (toplam): [uygulanmadı / solüsyon …… ml ; lidokain toplam …… mg (…… mg/kg) ; adrenalin ……]
-
-[İŞLEM ŞABLONU(LARI) + İLGİLİ VERİ BLOKLARI BURAYA EKLENİR]
-
-İntraoperatif bulgular: ……
-Tahmini kan kaybı: …… ml   Kan/kan ürünü: [yok / …… ünite ……]
-Dren(ler): Hemovac 12 Ch, sayı …… , çıkış yeri ……
-Sayım: [doğru / ……]
-Patoloji: [gönderilmedi / materyal …… ; ağırlık …… g]   Kültür/sitoloji: [yok / ……]
-Pansuman / korse / sütyen: ……
-Komplikasyon / beklenmeyen olay: [Yok / …… ; müdahale …… ; sonuç ……]
-Plandan sapma: [Yok / …… ; gerekçe ……]
-
-4. TAKİP
-Çıkış: Derlenme
-Flep / NAC / nörovasküler durum: [doğal, patolojik bulgu yok / ……]
-Hasta / yakını bilgilendirildi: [kim …… ], saat ……
-Postop plan:
-      - Korse bası kontrolü, pozisyon düzeltme takibi ve hasta eğitimi planlandı.
-      - Triflo ile solunum egzersizlerine başlanması planlandı.
-      - Postop 4. saatte oral rejim 1 ile beslenmeye başlanması ve tam kan sayımı kontrolü planlandı.
-      - Vital bulgular ve kan şekeri stabilse erken mobilizasyon planlandı.
-      - Mobilizasyon sonrası mesane rehabilitasyonu (klempleme) ile foley sondanın çekilmesi planlandı.
-      - DMAH postop 8. saatte başlanacak.
-      - Dren 24 saatlik takip edilecek.
-      (Uygulamalar servis gözlem notunda kaydedilecektir.)
-
-Cerrah: Adı soyadı ……   Diploma/tescil no ……   İmza/kaşe ……   Raporun yazıldığı tarih/saat ……
-```
-
-### ORTAK KAPANIŞ
-
-Kapanış alanları artık yukarıdaki RAPOR İSKELETİ'nin 3. ve 4. bölümlerindedir.
+Rapor iskeleti (ortak başlık ve ortak kapanış) yalnızca `rapor_iskeleti.txt` dosyasında tutulur (cerrahın 28.10.2026 tarihli son hali). İki kopya ayrışmasın diye bu dosyada tekrar edilmez (17.12.2026).
 
 ### Ortak veri blokları
 
@@ -126,7 +61,7 @@ Tekstürlü implantta BIA-ALCL bilgilendirmesi onamda: [evet / uygulanmaz]
 ```text
 LİPOSUCTION BLOĞU
 Islatma tekniği: [Wet / Superwet / Tümesan]
-Solüsyon (1000 ml başına): [Ringer laktat / %0,9 NaCl] …… ml + lidokain …… mg + adrenalin …… mg (1:…… ) [+ NaHCO3 …… mEq]
+Solüsyon (1000 ml başına): [Ringer laktat / %0,9 NaCl] …… ml + [lidokain …… mg / bupivakain …… mg] + adrenalin …… mg (1:…… ) [+ NaHCO3 …… mEq]
 Teknoloji: [SAL / PAL / VASER (prob …… , mod [sürekli / pulsatil], güç %…… , bölge başına süre …… dk) / Lazer / RF / HD-etching]
 Kanül(ler): …… mm , tip ……       Giriş noktaları: ……   (port koruyucu: [kullanıldı / uygulanmaz])
 Bölge                          | İnfiltrat (ml) | Toplam aspirat (ml) | Supernatant yağ (ml)
@@ -146,7 +81,7 @@ Ayak bileği Sağ / Sol          | …… / ……        | …… / ……     
 Gıdı (submental)               | ……             | ……                  | ……
 Diğer: ……                      | ……             | ……                  | ……
 TOPLAM                         | ……             | ……                  | ……
-Toplam lidokain: …… mg ÷ …… kg = …… mg/kg   (esas alınan üst limit: …… mg/kg)
+Toplam [lidokain / bupivakain]: …… mg ÷ …… kg = …… mg/kg   (esas alınan üst limit: …… mg/kg)
 Toplam adrenalin: …… mg = …… mg/kg
 Hesaplanan rezidüel sıvı: …… ml (…… ml/kg)
 Son nokta: pinch testi ve simetri kontrolü yapıldı; subdermal yağ tabakası korundu.

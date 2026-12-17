@@ -30,7 +30,7 @@ Bası noktaları pozisyona uygun pedlendi. Gözlere pomad uygulandı, kapaklar k
 Cilt hazırlığı: Povidon iyot, polihexanid solüsyon
 Antibiyotik profilaksisi: …… (ilaç) …… mg IV, insizyondan …… dk önce. Ek doz: [yok / …… mg, saat ……]
 VTE profilaksisi: Mekanik: antiembolik çorap ; Farmakolojik: [DMAH …… , ilk doz …… / planlanmadı – gerekçe …… / hasta reddetti]
-Lokal anestezik / tümesan (toplam): [uygulanmadı / solüsyon …… ml ; lidokain toplam …… mg (…… mg/kg) ; adrenalin ……]
+Lokal anestezik / tümesan (toplam): [uygulanmadı / solüsyon …… ml ; [lidokain / bupivakain] toplam …… mg (…… mg/kg) ; adrenalin ……]
 
 [İŞLEM ŞABLONU(LARI) + İLGİLİ VERİ BLOKLARI BURAYA EKLENİR]
 
