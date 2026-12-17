@@ -1,0 +1,60 @@
+AMELİYAT RAPORU (AMELİYAT NOTU)
+Hasta adı soyadı: ……            T.C. Kimlik / Pasaport No: ……        Doğum tarihi: ……
+Protokol / Dosya No: ……                           Ameliyat tarihi: ……
+Ameliyat türü: Elektif
+
+1. HİKAYE VE ENDİKASYON
+Başvuru şikayeti / talebi ve öykü: ……
+İşlemle ilişkili özgeçmiş (ek hastalık, ilaç, alerji): ……
+Antikoagülan / antiagregan: [kullanmıyor / …… ; kesilme tarihi ……]
+Sigara: [yok / var – bırakma süresi ……]
+Caprini skoru: ……
+
+2. FİZİK MUAYENE
+Ağırlık: …… kg   Boy: …… cm   VKİ: ……
+İşlem bölgesi bulguları ve preop asimetri: ……  (hastaya gösterildi, bilgilendirildi)
+Ön tanı (ICD-10): ……
+Planlanan işlem(ler): ……
+
+3. OPERASYON NOTU
+İnsizyon saati: ……   Son sütür saati: ……   Time-out saati: ……
+Sorumlu cerrah: ……   Anestezi uzmanı: ……
+Yapılan işlem(ler): ……
+Son tanı (postop): ……
+Anestezi tipi: Genel (ETT)
+Onam: İşleme özel bilgilendirilmiş onam alındı (tarih: ……). Fotoğraf onamı: var.
+Preop işaretleme: Cerrah tarafından, ayakta pozisyonda; taraf işareti yapıldı.
+Preop fotoğraflar kurumsal arşive kaydedildi.
+Pozisyon: [Supin / Prone / Jackknife / Litotomi]
+Bası noktaları pozisyona uygun pedlendi. Gözlere pomad uygulandı, kapaklar koruyucu ile kapatıldı.
+Cilt hazırlığı: Povidon iyot, polihexanid solüsyon
+Antibiyotik profilaksisi: …… (ilaç) …… mg IV, insizyondan …… dk önce. Ek doz: [yok / …… mg, saat ……]
+VTE profilaksisi: Mekanik: antiembolik çorap ; Farmakolojik: [DMAH …… , ilk doz …… / planlanmadı – gerekçe …… / hasta reddetti]
+Lokal anestezik / tümesan (toplam): [uygulanmadı / solüsyon …… ml ; lidokain toplam …… mg (…… mg/kg) ; adrenalin ……]
+
+[İŞLEM ŞABLONU(LARI) + İLGİLİ VERİ BLOKLARI BURAYA EKLENİR]
+
+İntraoperatif bulgular: ……
+Tahmini kan kaybı: …… ml   Kan/kan ürünü: [yok / …… ünite ……]
+Dren(ler): Hemovac 12 Ch, sayı …… , çıkış yeri ……
+Sayım: [doğru / ……]
+Patoloji: [gönderilmedi / materyal …… ; ağırlık …… g]   Kültür/sitoloji: [yok / ……]
+Pansuman / korse / sütyen: ……
+Komplikasyon / beklenmeyen olay: [Yok / …… ; müdahale …… ; sonuç ……]
+Plandan sapma: [Yok / …… ; gerekçe ……]
+
+4. TAKİP
+Çıkış: Derlenme
+Flep / NAC / nörovasküler durum: [doğal, patolojik bulgu yok / ……]
+Hasta / yakını bilgilendirildi: [kim …… ], saat ……
+Postop plan:
+      - Korse bası kontrolü, pozisyon düzeltme takibi ve hasta eğitimi planlandı.
+      - Triflo ile solunum egzersizlerine başlanması planlandı.
+      - Postop 4. saatte oral rejim 1 ile beslenmeye başlanması ve tam kan sayımı kontrolü planlandı.
+      - Vital bulgular ve kan şekeri stabilse erken mobilizasyon planlandı.
+      - Mobilizasyon sonrası mesane rehabilitasyonu (klempleme) ile foley sondanın çekilmesi planlandı.
+      - DMAH postop 8. saatte başlanacak.
+      - Dren 24 saatlik takip edilecek.
+      (Uygulamalar servis gözlem notunda kaydedilecektir.)
+
+Cerrah: Adı soyadı ……   Diploma/tescil no ……   İmza/kaşe ……   Raporun yazıldığı tarih/saat ……

@@ -1,0 +1,81 @@
+# Cerrah tercihleri
+
+- Referans şablon: Estetik_cerrahi_ameliyat_raporlari.md (PDF sürümü sağ kenardan kesik, kullanılmamalı).
+- Raporların sonuna "Bu rapor cerrah tarafından okunmuş, düzeltilmiş ve onaylanmıştır. İmza/Kaşe: …… Tarih/Saat: ……" satırı EKLENMEYECEK (cerrahın 25.10.2026 tarihli talimatı; proje talimatındaki kuralın yerine geçer).
+- Rapor iskeleti: rapor_iskeleti.txt (28.10.2026, cerrahın son hali). Dört ana başlık: Hikaye ve endikasyon, Fizik muayene, Operasyon notu, Takip. Ortak başlık ve kapanışın yerine geçer.
+- Güvenlik ve doğrulama beyanları (ör. ultrason kullanıldı, yalnız subkutan plan, sinir korundu, perfüzyon/simetri/hemostaz kontrol edildi, sayım tam, Medikolegal kontrol maddeleri) cerrah söylemese de rapora otomatik olarak onaylanmış yazılır ve rapordan sonra ayrı bir listede gösterilir; cerrah bu listeyi kontrol eder. Vaka bilgisiyle çelişen ya da yapılmayan işleme ait beyan doldurulmaz (cerrahın 11.11.2026 tarihli kararı; 10.11.2026 kararının yerine geçer).
+- Klinik standartlar (cerrahın 11–12.11.2026 tarihli seçimleri; vakada söylenmeyen alanlar bunlarla dolar, dikte farklıysa dikte geçerlidir; doldurulanlar rapordan sonra listelenir):
+  - Tüm vakalar – Anestezi tipi: Genel (ETT)
+  - Tüm vakalar – Antibiyotik profilaksisi: Sefazolin 1 g IV, insizyondan 30 dk önce
+  - Tüm vakalar (yüz germe ve boyun germe hariç) – Dren: Hemovac 12 Ch, 2 adet (çıkış yeri söylenmediyse boş)
+  - Tüm vakalar – İdrar sondası: Foley sonda takıldı
+  - Tüm vakalar – Farmakolojik VTE profilaksisi: DMAH, ilk doz postop 8. saatte (ilaç adı ve doz yazılmaz, boşluk bırakılmaz)
+  - Tüm vakalar – Komplikasyon / beklenmeyen olay: Yok (diktede hiçbir olay anlatılmadıysa)
+  - Tüm vakalar – Patoloji: gönderilmedi; Kültür/sitoloji: yok
+  - Tüm vakalar – Kapama: katlar halinde kapatıldı
+  - Meme işlemleri – Pansuman: steril pansuman + destek sütyeni
+  - Meme işlemleri – Ölçüm referansı: meme başı konumuna ait tüm ölçümler (preop meme başı seviyesi, yeni NAC noktası, NAC elevasyonu) sternal çentikten meme başına (SN-N, sternal notch-to-nipple distance) olarak yazılır; midklaviküler referans kullanılmaz. Değer söylenmediyse …… kalır
+  - Vücut işlemleri (abdominoplasti, liposuction, BBL, uyluk/kol germe) – Pansuman: steril pansuman + korse
+  - Yüz, göz, burun işlemleri – Pansuman: steril pansuman
+  - Tüm vakalar – Kan / kan ürünü: yok
+  - Tüm vakalar – Plandan sapma: yok (diktede sapma anlatılmadıysa)
+  - Tüm vakalar – Ameliyat sonu flep / NAC / nörovasküler durum: doğal, patolojik bulgu yok
+  - Tüm vakalar – Planlanan işlem: yapılan işlemle aynı (diktede fark anlatılmadıysa)
+  - Tüm vakalar – Son tanı (postop): ön tanı ile aynı (diktede fark anlatılmadıysa)
+  - Abdominoplasti – Tip: Tam abdominoplasti (alçak transvers insizyon, göbek sapı izole edildi)
+  - Abdominoplasti – Kas onarımı: vertikal rektus plikasyonu, ksifoid–pubis (kat sayısı ve sütür yazılmaz)
+  - Protez + meme dikleştirme – Pedikül: süperior
+  - Protez + meme dikleştirme – Cep planı: dual plane
+  - Protez + meme dikleştirme – NAC perfüzyonu kapanış sonunda: Sağ iyi, Sol iyi
+  - Protez + meme dikleştirme – İmplant hacminde intraop değişiklik: yok (diktede değişiklik anlatılmadıysa)
+  - Liposuction – Islatma tekniği: superwet
+  - Liposuction – Teknoloji: SAL (klasik aspirasyon)
+  - Yüz germe – SMAS yönetimi: deep plane (mandibula açısı–malar eminens hattından girildi, kompozit flep parotidomasseterik fasyadan kaldırıldı; zigomatik, masseterik ve mandibular ligamanlar serbestlendi)
+  - Yüz germe ve boyun germe – Hematom önlemi: hemostatik net (dren yazılmaz)
+  - Abdominoplasti, meme, yüz ve boyun işlemleri – Pozisyon: Supin
+  - Liposuction – Pozisyon: önce prone, sonra supin (bir pozisyon değişimi)
+  - Tüm vakalar – Sayım: doğru
+  - Tüm vakalar – Ek antibiyotik dozu: yok
+  - Tüm vakalar – İntraoperatif bulgular: özellik yok (diktede bulgu anlatılmadıysa)
+  - Abdominoplasti – Dren çıkış yeri: suprapubik bölge
+  - Abdominoplasti – Göbek: göbek sapı korundu, yeni yerine alındı (mini abdominoplasti söylendiyse uygulanmaz)
+  - Abdominoplasti – Herni: yok (diktede herni anlatılmadıysa)
+  - Abdominoplasti – Flep ve göbek perfüzyonu kapanışta: iyi
+  - Protez + meme dikleştirme – Cebe ulaşım: IMF üzerinden
+  - Protez + meme dikleştirme – Dren: Hemovac 12 Ch, her memeye 1 adet
+  - Meme dikleştirme ve Protez + meme dikleştirme – Areola çapı: 42 mm
+  - Liposuction – Giriş insizyonları: kapatıldı
+  - Yüz germe – Kapama öncesi hemostaz kontrolü: kan basıncı yükseltme testi ile
+  - Yüz germe – Traneksamik asit: topikal uygulandı (doz yazılmaz)
+  - Boyun germe – Preplatismal yağ: liposuction ile alındı
+  - Boyun germe – Derin boyun: anterior digastrik ve submandibular beze dokunulmadı
+  - Boyun germe – Lateral platisma süspansiyonu: mastoid fasyaya
+  - Yüz germe ve boyun germe (tek başına ya da birlikte) – Platisma miyotomisi: parsiyel lateral miyotomi (seviye söylenmediyse yazılmaz)
+  - Yüz germe – İnsizyon hattı: temporalde saç çizgisi boyunca (hairline), kulak önünde posttragal (retrotragal); şablondaki pretragal / preauriküler seçenekleri yerine bu yazılır
+  - Tüm vakalar – Postop plan: işleme uymayan satır çıkarılır (dren konmadıysa dren takibi, korse kullanılmadıysa korse kontrolü, sonda takılmadıysa sonda satırı); diğer satırlar aynen kalır
+  - Tüm vakalar – Başvuru şikayeti / öykü: formda ve diktede hiç öykü yoksa yalnızca "yapılan işlem talebiyle başvurdu" anlamında tek cümle yazılır; başka öykü bilgisi eklenmez
+  - Liposuction – Solüsyon: 1000 ml Ringer laktat başına 1 mg adrenalin (lidokain yazılmaz; bu satır rapordan çıkarılmaz)
+  - İmplant kullanılan vakalar – ÜTS kullanım bildirimi: yapıldı; implant kartı dolduruldu ve hastaya verildi (yapan / veren kişi ve tarih yazılmaz, boşluk bırakılmaz)
+  - Yüz germe – Fasiyal sinir dalları: görülmedi, diseksiyon güvenli planda
+  - Yüz germe – Büyük aurikular sinir: sağda ve solda tanımlandı ve korundu
+  - Boyun germe – Alt dudak depresör fonksiyonu (ekstübasyon sonrası): simetrik
+  - Abdominoplasti – Flep elevasyonu: göbek altında Scarpa fasyası korunarak (ICG ifadesi yazılmaz)
+  - Boyun germe – Lateral giriş ve lateral cilt eksizyonu: yalnız boyun germede ikisi de yok (yalnız submental insizyon); yüz germe ile birlikteyse yüz germe insizyonundan lateral giriş yazılır
+- Bilgi verilmediyse rapora yazılmayacak alanlar (11–12.11.2026):
+  - Tahmini kan kaybı
+  - Saatler ve süreler (time-out saati, onam tarihi, insizyon saati, son sütür saati, ameliyat ve anestezi süresi, işlem başlangıç/bitiş saatleri)
+  - Ölçümler (SN–N, N–IMF, taban genişliği, insizyon uzunluğu ve benzeri cm/mm ölçümleri)
+  - Sütür malzemesi (kapama ve fiksasyon sütürlerinin tipi/numarası)
+  - Lokal anestezik / infiltrasyon satırları (liposuction tümesan tablosu hariç)
+  - Anestezist adı
+  - Hasta / yakını bilgilendirildi satırı (kim, saat)
+  - Sorumlu cerrah adı, diploma/tescil no, imza/kaşe ve rapor yazım tarih/saati satırı
+  - Liposuction bölge tablosunda diktede geçmeyen bölge satırları (TOPLAM satırı her zaman kalır)
+  - Liposuction bloğunda bilgi verilmeyen alt satırlar (adrenalin, rezidüel sıvı, kanül, giriş noktaları, VASER ayarları)
+  - Preop bulgu satırlarında söylenmeyen bulgular (ptozis derecesi, diastazis, cilt fazlası, stria, jowl, nazolabial derinlik, platismal bant ve benzeri)
+  - DMAH ilaç adı ve dozu
+  - Yüz germede sinir stimülatörü satırı
+  - Kombine ameliyat çerçevesinin tamamı (özet başlık, pozisyon günlüğü, kümülatif özet, güvenlik limitleri beyanı, aşamalama gerekçesi)
+  - Yüz germede süspansiyon sütürü ve vektör satırı
+  - Protez + meme dikleştirmede tailor-tack sonrası "gerekli düzeltmeler" kısmı
+- İmplant kimliği alanları (üretici, model, hacim, seri no, lot no) çıkarılmaz; verilmediyse boş kalır ve uyarı verir.
